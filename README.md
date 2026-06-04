@@ -26,12 +26,12 @@ This app has two separate parts that work together:
 ### 1. The Backend — built with C#
 The backend is like the engine running behind the scenes. It handles:
 - **Storing tasks** in a database so they're saved permanently
-- **Responding to requests** from the frontend (e.g. "give me all tasks", "add this task", "delete that task")
+- **Responding to requests** from the frontend including "give me all tasks", "add this task", "delete that task"
 
 **Tools used:**
-- **C# with ASP.NET Core** — a programming language and framework commonly used to build APIs and web applications. Great for building reliable, fast backends.
-- **Entity Framework** — a tool that lets us work with the database using C# code instead of writing complex database queries manually
-- **SQLite** — a lightweight database that stores everything in a single file called `tasks.db`. Perfect for small projects because it requires zero setup.
+- **C# with ASP.NET Core** — a programming language and framework commonly used to build APIs and web applications.
+- **Entity Framework** — a tool that lets us work with the database using C# code instead of writing complex database queries manually.
+- **SQLite** — a lightweight database that stores everything in a single file called `tasks.db`.
 
 ### 2. The Frontend  — built with React
 The frontend is everything the user sees and interacts with in the browser. It handles:
@@ -40,23 +40,9 @@ The frontend is everything the user sees and interacts with in the browser. It h
 - Updating the screen instantly when something changes
 
 **Tools used:**
-- **React** — a popular JavaScript library for building user interfaces. It breaks the UI into small reusable pieces called components (like TaskCard, TaskColumn etc.)
-- **Vite** — a tool that helps run and build React apps quickly during development
-- **Vanilla JavaScript** — plain JavaScript (no extra libraries) used for things like form handling and interactions
-
----
-
-## How Do the Two Parts Talk to Each Other?
-
-The frontend and backend communicate through something called an **API** (Application Programming Interface). Think of it like a waiter in a restaurant:
-
-```
-You (React frontend) → Waiter (API) → Kitchen (C# backend + Database)
-```
-
-- When you open the app → React asks the API "give me all tasks" → C# fetches them from the database → React displays them
-- When you add a task → React sends the task details to the API → C# saves it to the database → React shows the new task on screen
-- When you move or delete a task → same process, just different instructions
+- **React** — a popular JavaScript library for building user interfaces. 
+- **Vite** — a tool that helps run and build React apps quickly during development.
+- **Vanilla JavaScript** — plain JavaScript used for things like form handling and interactions
 
 ---
 
@@ -83,20 +69,6 @@ personal-projects/
         ├── App.jsx             ← Main component, manages all the data and logic
         └── App.css             ← All the styling
 ```
-
----
-
-## Why These Tools?
-
-| Tool | Why We Used It |
-|------|---------------|
-| C# / ASP.NET Core | Industry standard for building backends, widely used in companies |
-| Entity Framework | Makes database work much simpler — no need to write raw SQL |
-| SQLite | Zero setup required, perfect for learning and small projects |
-| React | Most popular frontend library, used by companies everywhere |
-| Vite | Fast and simple way to run React during development |
-
----
 
 ## How to Run the App
 
