@@ -63,3 +63,17 @@ C:\Users\chaks\personal-projects\task-manager-api\obj\Debug\net10.0\refint\task-
 C:\Users\chaks\personal-projects\task-manager-api\obj\Debug\net10.0\task-manager-api.pdb
 C:\Users\chaks\personal-projects\task-manager-api\obj\Debug\net10.0\task-manager-api.genruntimeconfig.cache
 C:\Users\chaks\personal-projects\task-manager-api\obj\Debug\net10.0\ref\task-manager-api.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.barcodes.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.bouncy-castle-connector.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.forms.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.io.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.kernel.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.layout.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.pdfa.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.pdfua.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.sign.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.styledxmlparser.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.svg.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\itext.commons.dll
+C:\Users\chaks\personal-projects\task-manager-api\bin\Debug\net10.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\chaks\personal-projects\task-manager-api\obj\Debug\net10.0\task-manager-api.sourcelink.json
