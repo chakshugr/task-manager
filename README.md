@@ -23,7 +23,7 @@ This app is a digital version of that board. You can:
 
 This app has two separate parts that work together:
 
-### 1. The Backend (the "brain") — built with C#
+### 1. The Backend — built with C#
 The backend is like the engine running behind the scenes. It handles:
 - **Storing tasks** in a database so they're saved permanently
 - **Responding to requests** from the frontend (e.g. "give me all tasks", "add this task", "delete that task")
@@ -33,7 +33,7 @@ The backend is like the engine running behind the scenes. It handles:
 - **Entity Framework** — a tool that lets us work with the database using C# code instead of writing complex database queries manually
 - **SQLite** — a lightweight database that stores everything in a single file called `tasks.db`. Perfect for small projects because it requires zero setup.
 
-### 2. The Frontend (what you see) — built with React
+### 2. The Frontend  — built with React
 The frontend is everything the user sees and interacts with in the browser. It handles:
 - Displaying the three columns and task cards
 - Sending requests to the backend when you add, move, or delete a task
